@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev Mastery Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="quiz-container">
+        <div id="landing-page" class="page active">
+            <div class="icon-header">🚀</div>
+            <h1>Quiz</h1>
+            <p class="subtitle">Test about basics of HTML, CSS and Javascript.</p>
+            <div class="rules-box">
+                <p>• 15 Questions per session</p>
+                <p>• Single choice selection</p>
+            </div>
+            <button class="btn-primary" onclick="startQuiz()">Start Challenge</button>
+        </div>
+
+        <div id="quiz-page" class="page hidden">
+            <div class="quiz-header">
+                <div class="progress-info">
+                    <span id="question-number">Question 1</span>
+                    <span id="total-count">of 15</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div id="progress-bar-fill" class="progress-bar-fill"></div>
+                </div>
+            </div>
+
+            <h2 id="question-text">Loading Question...</h2>
+            
+            <div id="options-container" class="options-grid">
+                </div>
+            
+            <p id="error-message" class="error-msg"></p>
+
+            <div class="action-area">
+                <button id="next-button" class="btn-primary" onclick="nextQuestion()">Next Question</button>
+            </div>
+        </div>
+
+        <div id="result-page" class="page hidden">
+            <div class="icon-header">🏆</div>
+            <h1>Quiz Completed!</h1>
+            
+            <div class="score-card">
+                <div class="score-circle">
+                    <span id="marks">0</span>
+                    <span class="score-label">Score</span>
+                </div>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat-item correct">
+                    <span class="dot"></span> Correct: <span id="correct-count">0</span>
+                </div>
+                <div class="stat-item wrong">
+                    <span class="dot"></span> Incorrect: <span id="incorrect-count">0</span>
+                </div>
+            </div>
+
+            <h3>Answer Review</h3>
+            <div id="review-container" class="review-scroll">
+                </div>
+
+            <button class="btn-secondary" onclick="restartQuiz()">Return Home</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
